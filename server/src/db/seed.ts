@@ -1,0 +1,30 @@
+import "dotenv/config";
+import { closeDb, db } from "./index.js";
+import { seedStaticTroops } from "./seeds/static-troops.seed.js";
+import { seedNpcSpawnRegions } from "./seeds/npc-spawn-regions.seed.js";
+import { seedNpcDefinitions } from "./seeds/npc-definitions.seed.js";
+import { seedResourceSpawnRegions } from "./seeds/resource-spawn-regions.seed.js";
+import { seedResourceNodeDefinitions } from "./seeds/resource-node-definitions.seed.js";
+import { seedWildNodes } from "./seeds/wild-nodes.seed.js";
+import { seedStaticCommanders } from "./seeds/commander-seed.seeds.js";
+import { seedStaticSkills } from "./seeds/skill-seed.seed.js";
+import { seedStaticTalents } from "./seeds/talent-seed.seed.js";
+import { seedStaticItems } from "./seeds/item-seed.seed.js";
+import { seedHeraldryOptions } from "./seeds/heraldry-options.seed.js";
+import { seedAllianceRanks } from "./seeds/alliance-ranks.seed.js";
+
+await seedStaticTroops(db);
+await seedNpcSpawnRegions(db);
+await seedNpcDefinitions(db);
+await seedResourceSpawnRegions(db);
+await seedResourceNodeDefinitions(db);
+await seedWildNodes(db);
+await seedStaticSkills(db);
+await seedStaticTalents(db);
+await seedStaticItems(db);
+await seedStaticCommanders(db);
+await seedHeraldryOptions(db);
+await seedAllianceRanks(db);
+await closeDb();
+
+console.log("Seeded database");

@@ -1,0 +1,1 @@
+ALTER TABLE "commanders" DROP COLUMN "character_key";

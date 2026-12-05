@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="FlagPlacementBanner.uss" />
+    <ui:VisualElement name="banner-root" class="banner-root">
+        <ui:VisualElement name="banner" class="banner">
+            <ui:Label name="title" class="title" text="Place your alliance flag" />
+            <ui:Label name="hint" class="hint" text="Click a spot on the map. Right-click or Esc to cancel." />
+            <ui:Label name="error" class="error" text="" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

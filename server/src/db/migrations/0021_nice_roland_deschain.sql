@@ -1,0 +1,1 @@
+ALTER TABLE "commanders" ADD COLUMN "hex_locked_key" varchar(255) NOT NULL;

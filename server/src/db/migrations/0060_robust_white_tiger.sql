@@ -1,0 +1,1 @@
+ALTER TABLE "commanders" ADD COLUMN "agility" integer NOT NULL;

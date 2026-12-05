@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="KingdomInfoPanel.uss" />
+    <ui:VisualElement name="panel" class="panel">
+        <ui:Label name="name" class="name" text="Kingdom" />
+        <ui:VisualElement class="meta-row">
+            <ui:Label name="player" class="player" text="[TAG] Player" />
+            <ui:Label name="coords" class="coords" text="X: 0  Y: 0" />
+        </ui:VisualElement>
+        <ui:VisualElement class="stat-row">
+            <ui:Label class="stat-label" text="Castle" />
+            <ui:Label name="castle" class="stat-value" text="Lv. 1" />
+        </ui:VisualElement>
+        <ui:VisualElement class="stat-row">
+            <ui:Label class="stat-label" text="Power" />
+            <ui:Label name="power" class="stat-value" text="0" />
+        </ui:VisualElement>
+        <ui:VisualElement class="stat-row">
+            <ui:Label class="stat-label" text="Kills" />
+            <ui:Label name="kills" class="stat-value" text="0" />
+        </ui:VisualElement>
+        <ui:VisualElement class="stat-row">
+            <ui:Label class="stat-label" text="Deaths" />
+            <ui:Label name="deaths" class="stat-value" text="0" />
+        </ui:VisualElement>
+        <ui:Label name="relation" class="relation" text="" />
+    </ui:VisualElement>
+</ui:UXML>

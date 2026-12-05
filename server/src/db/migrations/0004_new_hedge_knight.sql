@@ -1,0 +1,1 @@
+ALTER TABLE "npc_definitions" ADD COLUMN "portrait_key" varchar(255);

@@ -1,0 +1,78 @@
+:root {
+    --plate: rgba(15, 18, 23, 0.82);
+    --plate-edge: rgba(58, 66, 80, 0.9);
+    --own-edge: #C6903F;
+    --bronze: #C6903F;
+    --parchment: #ECE4D2;
+    --on-bronze: #1A1208;
+}
+
+.plate {
+    width: 420px;
+    flex-direction: row;
+    align-items: center;
+    padding: 6px 14px 6px 8px;
+    border-radius: 16px;
+    border-width: 2px;
+    border-color: var(--plate-edge);
+    background-color: var(--plate);
+}
+
+.plate.own {
+    border-color: var(--own-edge);
+}
+
+.level {
+    width: 52px;
+    height: 52px;
+    margin-right: 10px;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+    background-image: url("/Assets/UI/Basic/Hex.png");
+    -unity-background-image-tint-color: var(--bronze);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.level-text {
+    color: var(--on-bronze);
+    font-size: 26px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+}
+
+.texts {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    justify-content: center;
+}
+
+.name-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.tag {
+    color: var(--bronze);
+    font-size: 30px;
+    -unity-font-style: bold;
+    margin: 0 8px 0 0;
+    padding: 0;
+    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.8);
+}
+
+.name {
+    color: var(--parchment);
+    font-size: 32px;
+    -unity-font-style: bold;
+    margin: 0;
+    padding: 0;
+    flex-shrink: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.8);
+}

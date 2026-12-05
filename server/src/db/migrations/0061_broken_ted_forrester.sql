@@ -1,0 +1,1 @@
+ALTER TYPE "public"."commander_specialization" ADD VALUE 'rally' BEFORE 'slayer';

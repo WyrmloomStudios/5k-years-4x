@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="KingdomNameplate.uss" />
+    <ui:VisualElement name="plate" class="plate">
+        <ui:VisualElement name="level" class="level">
+            <ui:Label name="level-text" class="level-text" text="0" />
+        </ui:VisualElement>
+        <ui:VisualElement name="texts" class="texts">
+            <ui:VisualElement class="name-row">
+                <ui:Label name="tag" class="tag" text="[TAG]" />
+                <ui:Label name="name" class="name" text="Player" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

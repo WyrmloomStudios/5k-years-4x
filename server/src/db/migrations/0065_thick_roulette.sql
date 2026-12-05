@@ -1,0 +1,1 @@
+ALTER TYPE "public"."npc_type" ADD VALUE 'dummy';

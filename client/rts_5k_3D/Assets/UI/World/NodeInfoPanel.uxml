@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="NodeInfoPanel.uss" />
+    <ui:VisualElement name="panel" class="panel">
+        <ui:Label name="name" class="name" text="Node" />
+        <ui:VisualElement class="meta-row">
+            <ui:Label name="tier" class="tier" text="Lv. 1" />
+            <ui:Label name="coords" class="coords" text="X: 0  Y: 0" />
+        </ui:VisualElement>
+        <ui:VisualElement class="stat-row">
+            <ui:Label class="stat-label" text="Remaining" />
+            <ui:Label name="remaining" class="stat-value" text="0 / 0" />
+        </ui:VisualElement>
+        <ui:VisualElement class="stat-row">
+            <ui:Label class="stat-label" text="Gather rate" />
+            <ui:Label name="gather-rate" class="stat-value" text="0" />
+        </ui:VisualElement>
+        <ui:Label name="occupant" class="occupant" text="Unoccupied" />
+    </ui:VisualElement>
+</ui:UXML>

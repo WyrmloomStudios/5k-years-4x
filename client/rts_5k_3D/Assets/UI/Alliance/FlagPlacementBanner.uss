@@ -1,0 +1,54 @@
+:root {
+    --panel: rgba(27, 32, 41, 0.94);
+    --edge: #3A4250;
+    --bronze: #C6903F;
+    --danger: #D9544F;
+    --parchment: #ECE4D2;
+    --muted: #9AA3B2;
+}
+
+.banner-root {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 24px;
+    align-items: center;
+}
+
+.banner {
+    min-width: 420px;
+    padding: 12px 24px;
+    border-radius: 14px;
+    border-width: 2px;
+    border-color: var(--bronze);
+    background-color: var(--panel);
+    align-items: center;
+}
+
+.title {
+    color: var(--parchment);
+    font-size: 26px;
+    -unity-font-style: bold;
+    margin: 0;
+    padding: 0;
+}
+
+.hint {
+    color: var(--muted);
+    font-size: 18px;
+    margin: 4px 0 0 0;
+    padding: 0;
+}
+
+.error {
+    color: var(--danger);
+    font-size: 18px;
+    -unity-font-style: bold;
+    margin: 6px 0 0 0;
+    padding: 0;
+    display: none;
+}
+
+.banner.failed .error {
+    display: flex;
+}

@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="AllianceBuildingNameplate.uss" />
+    <ui:VisualElement name="plate" class="plate">
+        <ui:VisualElement class="name-row">
+            <ui:Label name="tag" class="tag" text="[TAG]" />
+            <ui:Label name="title" class="title" text="Alliance Flag" />
+        </ui:VisualElement>
+        <ui:VisualElement name="progress" class="progress">
+            <ui:VisualElement name="fill" class="fill" />
+        </ui:VisualElement>
+        <ui:Label name="garrison" class="garrison" text="0 troops" />
+    </ui:VisualElement>
+</ui:UXML>

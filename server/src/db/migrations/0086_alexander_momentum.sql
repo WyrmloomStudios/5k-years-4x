@@ -1,0 +1,1 @@
+ALTER TABLE "marches" ADD COLUMN "momentum" jsonb;

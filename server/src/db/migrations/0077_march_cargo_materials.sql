@@ -1,0 +1,1 @@
+ALTER TABLE "marches" ADD COLUMN "cargo_materials" jsonb DEFAULT '{}'::jsonb NOT NULL;

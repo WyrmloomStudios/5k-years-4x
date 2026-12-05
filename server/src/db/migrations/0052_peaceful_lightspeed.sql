@@ -1,0 +1,1 @@
+ALTER TABLE "troops" ADD COLUMN "icon_key" varchar(255) DEFAULT '' NOT NULL;

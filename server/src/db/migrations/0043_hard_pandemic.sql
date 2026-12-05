@@ -1,0 +1,2 @@
+CREATE TYPE "public"."target_language" AS ENUM('EN-US', 'ES', 'PT-BR', 'ZH-HANS', 'RU', 'FR', 'KO', 'DE', 'JA', 'TR', 'VI', 'AR');--> statement-breakpoint
+ALTER TABLE "players" ADD COLUMN "preferred_language" "target_language" DEFAULT 'EN-US' NOT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE "marches" ADD COLUMN "formation" varchar(32) DEFAULT 'none' NOT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE "node_definitions" DROP COLUMN "level";

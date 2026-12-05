@@ -1,0 +1,73 @@
+:root {
+    --plate: rgba(15, 18, 23, 0.82);
+    --plate-edge: rgba(58, 66, 80, 0.9);
+    --own-edge: #C6903F;
+    --bronze: #C6903F;
+    --parchment: #ECE4D2;
+    --muted: #9AA3B2;
+    --track: rgba(255, 255, 255, 0.12);
+}
+
+.plate {
+    width: 360px;
+    padding: 6px 14px;
+    border-radius: 16px;
+    border-width: 2px;
+    border-color: var(--plate-edge);
+    background-color: var(--plate);
+}
+
+.plate.own {
+    border-color: var(--own-edge);
+}
+
+.name-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.tag {
+    color: var(--bronze);
+    font-size: 28px;
+    -unity-font-style: bold;
+    margin: 0 8px 0 0;
+    padding: 0;
+    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.8);
+}
+
+.title {
+    color: var(--parchment);
+    font-size: 28px;
+    -unity-font-style: bold;
+    margin: 0;
+    padding: 0;
+    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.8);
+}
+
+.progress {
+    height: 12px;
+    margin: 6px 0 4px 0;
+    border-radius: 6px;
+    background-color: var(--track);
+    overflow: hidden;
+}
+
+.plate.built .progress {
+    display: none;
+}
+
+.fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 6px;
+    background-color: var(--bronze);
+}
+
+.garrison {
+    color: var(--muted);
+    font-size: 20px;
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+}

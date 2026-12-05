@@ -1,0 +1,80 @@
+:root {
+    --panel: rgba(15, 18, 23, 0.9);
+    --panel-edge: rgba(58, 66, 80, 0.9);
+    --bronze: #C6903F;
+    --parchment: #ECE4D2;
+    --muted: #9AA3B2;
+}
+
+.panel {
+    width: 300px;
+    padding: 8px 12px;
+    border-radius: 14px;
+    border-width: 2px;
+    border-color: var(--panel-edge);
+    background-color: var(--panel);
+}
+
+.name {
+    color: var(--parchment);
+    font-size: 26px;
+    -unity-font-style: bold;
+    margin: 0 0 2px 0;
+    padding: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.meta-row {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.tier {
+    color: var(--bronze);
+    font-size: 19px;
+    -unity-font-style: bold;
+    margin: 0 10px 0 0;
+    padding: 0;
+}
+
+.coords {
+    color: var(--muted);
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+.stat-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2px;
+}
+
+.stat-label {
+    color: var(--muted);
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+.stat-value {
+    color: var(--parchment);
+    font-size: 19px;
+    margin: 0;
+    padding: 0;
+}
+
+.occupant {
+    color: var(--bronze);
+    font-size: 18px;
+    -unity-font-style: italic;
+    margin: 4px 0 0 0;
+    padding: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

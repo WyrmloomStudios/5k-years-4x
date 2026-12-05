@@ -1,0 +1,1 @@
+ALTER TYPE "public"."node_category" ADD VALUE 'wild';

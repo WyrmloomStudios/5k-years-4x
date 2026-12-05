@@ -1,0 +1,1 @@
+ALTER TABLE "npc_definitions" ALTER COLUMN "portrait_key" SET NOT NULL;

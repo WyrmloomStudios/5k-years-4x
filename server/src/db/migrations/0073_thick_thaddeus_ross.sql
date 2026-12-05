@@ -1,0 +1,2 @@
+ALTER TABLE "commanders" ADD COLUMN "medal_item_id" uuid;--> statement-breakpoint
+ALTER TABLE "commanders" ADD CONSTRAINT "commanders_medal_item_id_items_id_fk" FOREIGN KEY ("medal_item_id") REFERENCES "public"."items"("id") ON DELETE set null ON UPDATE no action;

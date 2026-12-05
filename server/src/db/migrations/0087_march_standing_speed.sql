@@ -1,0 +1,1 @@
+ALTER TABLE "marches" ADD COLUMN "standing_speed_percent" real DEFAULT 0 NOT NULL;

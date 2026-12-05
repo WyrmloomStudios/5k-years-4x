@@ -1,0 +1,37 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="ChatWindow.uss" />
+    <ui:VisualElement name="chat-root" class="chat-root">
+        <ui:VisualElement name="window" class="window">
+            <ui:VisualElement name="header" class="header">
+                <ui:Label name="title" class="title" text="Kingdom" />
+                <ui:Button name="close" class="icon-button" text="✕" />
+            </ui:VisualElement>
+            <ui:VisualElement name="tabs" class="tabs">
+                <ui:Button name="tab-kingdom" class="tab" text="Kingdom">
+                    <ui:Label name="badge-kingdom" class="badge" text="0" />
+                </ui:Button>
+                <ui:Button name="tab-alliance" class="tab" text="Alliance">
+                    <ui:Label name="badge-alliance" class="badge" text="0" />
+                </ui:Button>
+                <ui:Button name="tab-player" class="tab" text="Whispers">
+                    <ui:Label name="badge-player" class="badge" text="0" />
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement name="log-wrap" class="log-wrap">
+                <ui:ScrollView name="log" class="log" mode="Vertical" touch-scroll-type="Elastic" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" />
+                <ui:Label name="empty" class="empty" text="No messages yet." />
+                <ui:Button name="new-messages" class="pill" text="1 new message ↓" />
+            </ui:VisualElement>
+            <ui:VisualElement name="reply-bar" class="reply-bar">
+                <ui:Label name="reply-text" class="reply-text" text="Replying to" />
+                <ui:Button name="cancel-reply" class="icon-button small" text="✕" />
+            </ui:VisualElement>
+            <ui:Label name="status" class="status" text="" />
+            <ui:VisualElement name="composer" class="composer">
+                <ui:TextField name="input" class="input" max-length="500" placeholder-text="Say something" hide-placeholder-on-focus="false" />
+                <ui:Label name="counter" class="counter" text="0/500" />
+                <ui:Button name="send" class="send" text="Send" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

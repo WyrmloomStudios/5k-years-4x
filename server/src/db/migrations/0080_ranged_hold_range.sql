@@ -1,0 +1,1 @@
+ALTER TABLE "marches" ADD COLUMN "hold_range" real DEFAULT 0 NOT NULL;

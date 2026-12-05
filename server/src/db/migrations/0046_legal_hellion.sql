@@ -1,0 +1,2 @@
+CREATE UNIQUE INDEX "marches_live_commander_idx" ON "marches" USING btree ("attacker_kingdom_id","commander_id") WHERE "marches"."status" <> 'arrived' AND "marches"."commander_id" IS NOT NULL;--> statement-breakpoint
+CREATE UNIQUE INDEX "marches_live_lieutenant_idx" ON "marches" USING btree ("attacker_kingdom_id","lieutenant_id") WHERE "marches"."status" <> 'arrived' AND "marches"."lieutenant_id" IS NOT NULL;

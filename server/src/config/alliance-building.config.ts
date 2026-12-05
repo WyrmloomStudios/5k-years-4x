@@ -1,0 +1,23 @@
+import { KINGDOM_CLEAR_RADIUS } from "./kingdom.config.js";
+
+const FLAG_RADIUS = 1.5;
+
+export const ALLIANCE_BUILDING_CONFIG = {
+  FLAG_BUILD_SECONDS: 2 * 60 * 60,
+  FLAG_BUILD_RATE_PER_TROOP: 0.001,
+  FLAG_RADIUS,
+  FLAG_TERRITORY_RADIUS: 12,
+  FLAG_MIN_SPACING: 6,
+  FLAG_KINGDOM_CLEARANCE: KINGDOM_CLEAR_RADIUS - FLAG_RADIUS,
+  FLAG_OBJECT_CLEARANCE: 1,
+  MAX_CONSTRUCTING_FLAGS_PER_ALLIANCE: 3,
+  MAX_FLAGS_PER_ALLIANCE: 50,
+} as const;
+
+export function buildRatePerSecond(garrisonTroops: number): number {
+  return (
+    1 +
+    Math.max(0, garrisonTroops) *
+      ALLIANCE_BUILDING_CONFIG.FLAG_BUILD_RATE_PER_TROOP
+  );
+}
